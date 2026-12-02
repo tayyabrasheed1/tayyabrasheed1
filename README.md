@@ -9,6 +9,7 @@ bad records quarantined instead of dropped, and tests on every model. I like mes
 **Open to Data Engineering roles** (remote or Pakistan).
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Tayyab%20Rasheed-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/tayyab-rasheed-b65b60210)
+[![Email](https://img.shields.io/badge/Email-tayyabrasheed.1%40outlook.com-0078D4?style=flat&logo=microsoftoutlook&logoColor=white)](mailto:tayyabrasheed.1@outlook.com)
 
 ---
 
