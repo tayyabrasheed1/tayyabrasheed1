@@ -17,7 +17,7 @@ bad records quarantined instead of dropped, and tests on every model. I like mes
 
 | Project | What it does | Stack |
 |---|---|---|
-| [**pk-price-pipeline**](https://github.com/tayyabrasheed1/pk-price-pipeline) | Weekly prices of 51 essential items in 17 Pakistani cities from PBS Excel files, joined to SBP exchange-rate PDFs. 52k rows, 100% validated, quarantine for bad rows. | Python · DuckDB · dbt · Streamlit |
+| [**pk-price-pipeline**](https://github.com/tayyabrasheed1/pk-price-pipeline)<br>[Live demo](https://pk-price-pipeline-hxcqcmgr9uclyh7pcakkjh.streamlit.app/) | Weekly prices of 51 essential items in 17 Pakistani cities from PBS Excel files, joined to SBP exchange-rate PDFs. 52k rows, 100% validated, quarantine for bad rows. | Python · DuckDB · dbt · Streamlit |
 | [**Premier-league-pipeline**](https://github.com/tayyabrasheed1/Premier-league-pipeline) | Daily Premier League pipeline from a public API: raw JSON zone, schema checks, idempotent upserts, dbt models and a dashboard. | Airflow · Postgres · dbt · Docker |
 | [**PSX-DataBricks-Pipeline**](https://github.com/tayyabrasheed1/PSX-DataBricks-Pipeline) | Pakistan Stock Exchange ETL on the Bronze / Silver / Gold medallion architecture with scheduled jobs. | Databricks · PySpark · Delta Lake |
 | [**csv-to-postgres-etl**](https://github.com/tayyabrasheed1/csv-to-postgres-etl) | Defensive ETL that cleans messy CSV data and streams it into a containerized PostgreSQL database. | Python · pandas · SQLAlchemy · Docker |
