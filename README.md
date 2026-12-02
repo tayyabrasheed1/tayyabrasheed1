@@ -17,7 +17,7 @@ bad records quarantined instead of dropped, and tests on every model. I like mes
 
 | Project | What it does | Stack |
 |---|---|---|
-| [**pk-price-pipeline**](https://github.com/tayyabrasheed1/pk-price-pipeline)<br>[Live demo](https://pk-price-pipeline-hxcqcmgr9uclyh7pcakkjh.streamlit.app/) | Weekly prices of 51 essential items in 17 Pakistani cities from PBS Excel files, joined to SBP exchange-rate PDFs. 52k rows, 100% validated, quarantine for bad rows. | Python · DuckDB · dbt · Streamlit |
+| [**pk-price-pipeline**](https://github.com/tayyabrasheed1/pk-price-pipeline)<br>[Live demo](https://pk-price-pipeline-hxcqcmgr9uclyh7pcakkjh.streamlit.app/) | Weekly prices of 51 essential items in 17 Pakistani cities from PBS Excel files, joined to SBP exchange-rate PDFs. 52k rows, 100% validated, quarantine for bad rows. Runs every week on GitHub Actions and also feeds an **Azure lakehouse**: raw files in ADLS Gen2, a Databricks job building Bronze/Silver/Gold Delta tables, infra in Bicep. | Python · DuckDB · dbt · Streamlit · Azure · Databricks · PySpark · Delta Lake |
 | [**Premier-league-pipeline**](https://github.com/tayyabrasheed1/Premier-league-pipeline) | Daily Premier League pipeline from a public API: raw JSON zone, schema checks, idempotent upserts, dbt models and a dashboard. | Airflow · Postgres · dbt · Docker |
 | [**PSX-DataBricks-Pipeline**](https://github.com/tayyabrasheed1/PSX-DataBricks-Pipeline) | Pakistan Stock Exchange ETL on the Bronze / Silver / Gold medallion architecture with scheduled jobs. | Databricks · PySpark · Delta Lake |
 | [**csv-to-postgres-etl**](https://github.com/tayyabrasheed1/csv-to-postgres-etl) | Defensive ETL that cleans messy CSV data and streams it into a containerized PostgreSQL database. | Python · pandas · SQLAlchemy · Docker |
@@ -41,6 +41,11 @@ bad records quarantined instead of dropped, and tests on every model. I like mes
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
 ![DuckDB](https://img.shields.io/badge/DuckDB-FFF000?style=flat&logo=duckdb&logoColor=black)
 ![Delta Lake](https://img.shields.io/badge/Delta%20Lake-00ADD4?style=flat&logo=delta&logoColor=white)
+
+**Cloud** &nbsp;
+![Microsoft Azure](https://img.shields.io/badge/Azure-0078D4?style=flat&logo=microsoftazure&logoColor=white)
+![ADLS Gen2](https://img.shields.io/badge/ADLS%20Gen2-0078D4?style=flat&logo=microsoftazure&logoColor=white)
+![Bicep](https://img.shields.io/badge/Bicep-0078D4?style=flat&logo=microsoftazure&logoColor=white)
 
 **Tooling** &nbsp;
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
